@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Оля — учебные проекты</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#about">Оля</a>
+      <nav aria-label="Разделы сайта">
+        <a href="#about">Обо мне</a>
+        <a href="#projects">Проекты</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro" id="about" aria-labelledby="intro-title">
+      <h1 id="intro-title">Привет, я Оля.</h1>
+      <p>
+        Изучаю веб-разработку. Делаю страницы на HTML и CSS
+        и пробую создавать интерактивные приложения на Python.
+      </p>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Проекты</h2>
+
+      <div class="project-grid">
+        <article class="project">
+          <h3>Сайт-визитка</h3>
+          <p>
+            Страница, которую ты сейчас читаешь.
+            Карточки стоят рядом на широком экране и друг под другом на телефоне.
+          </p>
+          <p class="technology">HTML и CSS</p>
+        </article>
+
+        <article class="project">
+          <h3>Лабиринт</h3>
+          <p>
+            Приложение генерирует лабиринт выбранного размера
+            и рисует кратчайший путь от входа до выхода.
+          </p>
+          <p class="technology">Python и Gradio</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contacts" id="contacts" aria-labelledby="contacts-title">
+      <h2 id="contacts-title">Контакты</h2>
+      <ul class="contact-list">
+        <li><a href="https://github.com/olyadiya">GitHub · olyadiya</a></li>
+        <li><a href="https://huggingface.co/oladyia">Hugging Face · oladyia</a></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
