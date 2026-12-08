@@ -3,62 +3,121 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Оля — учебные проекты</title>
+  <meta name="description" content="Ольга Ипатова — студентка магистратуры НИУ ВШЭ. Проекты по языковым технологиям, анализу данных и веб-разработке.">
+  <title>Ольга Ипатова — проекты и опыт</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#about">Оля</a>
-      <nav aria-label="Разделы сайта">
-        <a href="#about">Обо мне</a>
+  <div class="page">
+    <header class="topbar">
+      <a class="brand" href="#about">Ольга Ипатова</a>
+      <nav aria-label="Разделы страницы">
         <a href="#projects">Проекты</a>
+        <a href="#experience">Опыт</a>
         <a href="#contacts">Контакты</a>
       </nav>
-    </div>
-  </header>
+      <button id="theme" type="button" hidden>Включить тёмную тему</button>
+    </header>
 
-  <main class="container">
-    <section class="intro" id="about" aria-labelledby="intro-title">
-      <h1 id="intro-title">Привет, я Оля.</h1>
-      <p>
-        Изучаю веб-разработку. Делаю страницы на HTML и CSS
-        и пробую создавать интерактивные приложения на Python.
-      </p>
-    </section>
+    <main>
+      <section class="hero" id="about" aria-labelledby="name">
+        <div class="hero-copy">
+          <p class="label">Языковые технологии и анализ данных</p>
+          <h1 id="name">Ольга<br>Ипатова</h1>
+          <p class="intro">Привет, я Оля. Учусь в магистратуре НИУ ВШЭ, работаю с данными на Python и SQL и делаю проекты по рекомендательным системам и языковым моделям.</p>
+          <div class="actions">
+            <a class="primary" href="#projects">Смотреть проекты <span aria-hidden="true">↓</span></a>
+            <a href="https://www.instagram.com/olyadiya/">Instagram @olyadiya <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true"><span>ОИ</span></div>
+      </section>
 
-    <section id="projects" aria-labelledby="projects-title">
-      <h2 id="projects-title">Проекты</h2>
+      <section class="section" aria-labelledby="projects">
+        <h2 id="projects">Проекты</h2>
+        <div class="project-filter" hidden>
+          <label for="project-search">Поиск по проектам</label>
+          <input id="project-search" type="search" placeholder="Например, Python" aria-describedby="project-search-status">
+          <p id="project-search-status" role="status"></p>
+        </div>
+        <div class="cards">
+          <article>
+            <p class="label">Python · TruncatedSVD</p>
+            <h3>Рекомендательная система Steam</h3>
+            <p>Построила модель рекомендаций на датасете Steam с помощью TruncatedSVD.</p>
+            <a href="https://github.com/olyadiya/RecSystem_ML">Код на GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+          <article>
+            <p class="label">Малые языковые модели</p>
+            <h3>Мониторинг в онлайн-психотерапии</h3>
+            <p>Разрабатываю инструмент регулярного отслеживания динамики состояния клиентов. Вместе с заказчиком определяю, какие показатели отслеживать и как оценивать качество модели.</p>
+          </article>
+          <article>
+            <p class="label">NLP · Разметка данных</p>
+            <h3>Юридические тексты для LLM</h3>
+            <p>Разрабатывала критерии разметки судебных решений по налоговым спорам и проверяла качество данных. Результаты опубликованы в трудах конференции «Диалог 2026».</p>
+          </article>
+          <article>
+            <p class="label">Python · Gradio</p>
+            <h3>Лабиринт</h3>
+            <p>Приложение генерирует лабиринт заданного размера и показывает кратчайший путь от входа до выхода.</p>
+            <a href="https://huggingface.co/spaces/oladyia/maze">Открыть в Hugging Face <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="wide">
+            <div>
+              <p class="label">HTML · CSS · JavaScript</p>
+              <h3>Сайт-визитка</h3>
+              <p>Адаптивная страница с проектами, контактами и переключателем темы.</p>
+            </div>
+            <a href="https://github.com/olyadiya/olyadiya.github.io">Исходники на GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </section>
 
-      <div class="project-grid">
-        <article class="project">
-          <h3>Сайт-визитка</h3>
-          <p>
-            Страница, которую ты сейчас читаешь.
-            Карточки стоят рядом на широком экране и друг под другом на телефоне.
-          </p>
-          <p class="technology">HTML и CSS</p>
-        </article>
+      <section class="section" aria-labelledby="experience">
+        <h2 id="experience">Опыт и образование</h2>
+        <div class="profile">
+          <div class="timeline">
+            <article>
+              <p class="label">С 2023 года</p>
+              <h3>RedPlus Store</h3>
+              <p>Бизнес-ассистент основательницы бренда. Организовала более 45 фотосъёмок, координирую маркетинговые мероприятия и работу с подрядчиками, пишу инструкции для команды.</p>
+            </article>
+            <article>
+              <p class="label">С 2025 года</p>
+              <h3>НИУ ВШЭ</h3>
+              <p>Магистратура «Языковые технологии в бизнесе и образовании».</p>
+            </article>
+            <article>
+              <p class="label">2021–2025</p>
+              <h3>МГЛУ</h3>
+              <p>Бакалавриат по лингвистике. Изучала английский и французский и методику преподавания иностранных языков.</p>
+            </article>
+          </div>
+          <aside class="skills" aria-labelledby="skills">
+            <h3 id="skills">Навыки и языки</h3>
+            <ul>
+              <li>Python, pandas, scikit-learn</li>
+              <li>SQL</li>
+              <li>Рекомендательные системы</li>
+              <li>Разметка данных и оценка моделей</li>
+              <li>Английский C1</li>
+              <li>Французский B2</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+    </main>
 
-        <article class="project">
-          <h3>Лабиринт</h3>
-          <p>
-            Приложение генерирует лабиринт выбранного размера
-            и рисует кратчайший путь от входа до выхода.
-          </p>
-          <p class="technology">Python и Gradio</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="contacts" id="contacts" aria-labelledby="contacts-title">
-      <h2 id="contacts-title">Контакты</h2>
-      <ul class="contact-list">
-        <li><a href="https://github.com/olyadiya">GitHub · olyadiya</a></li>
-        <li><a href="https://huggingface.co/oladyia">Hugging Face · oladyia</a></li>
+    <footer class="section" aria-labelledby="contacts">
+      <h2 id="contacts">Контакты</h2>
+      <ul class="socials">
+        <li><a href="https://www.instagram.com/olyadiya/">Instagram @olyadiya <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/olyadiya">GitHub <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://huggingface.co/oladyia">Hugging Face <span aria-hidden="true">↗</span></a></li>
       </ul>
-    </section>
-  </main>
-  <script src="script.js"></script>
+    </footer>
+  </div>
 </body>
 </html>
